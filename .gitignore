@@ -1,0 +1,17 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境 (如果有)
+venv/
+env/
+.env
+
+# 数据库和日志
+chat_history.db
+bot.log
+
+# 临时截图
+*.png
+*.jpg
